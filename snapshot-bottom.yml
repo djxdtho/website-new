@@ -1,0 +1,144 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e7]:
+    - generic [ref=e8]: AA
+    - generic [ref=e9]:
+      - button [ref=e10]
+      - button [ref=e14]
+      - button [ref=e20]
+      - button [ref=e23]
+      - button "Work" [ref=e1821]
+      - button [ref=e31]
+      - button [ref=e35]
+      - button [ref=e39]
+      - button [ref=e1851]
+  - generic [ref=e45]:
+    - generic [ref=e67]:
+      - link "GitHub" [ref=e68] [cursor=pointer]:
+        - /url: https://github.com/djxdtho
+      - link "Instagram" [ref=e71] [cursor=pointer]:
+        - /url: https://instagram.com/AAelementsweb
+      - link "TikTok" [ref=e74] [cursor=pointer]:
+        - /url: https://tiktok.com/@aaelements
+      - link "Snapchat" [ref=e77] [cursor=pointer]:
+        - /url: https://snapchat.com/add/djxdtho
+      - link "Email" [ref=e80] [cursor=pointer]:
+        - /url: mailto:AAelementsweb@gmail.com
+    - generic:
+      - heading "AA Elements" [level=1]
+      - paragraph: Abdurrahman Ali
+      - paragraph
+      - generic [ref=e84]
+  - generic [ref=e89]:
+    - generic [ref=e90]:
+      - generic [ref=e91]
+      - generic [ref=e94]
+      - generic [ref=e97]
+      - generic [ref=e100]
+      - generic [ref=e103]
+      - generic [ref=e106]
+      - generic [ref=e109]
+    - generic [ref=e112]:
+      - generic [ref=e113]
+      - generic [ref=e116]
+      - generic [ref=e119]
+      - generic [ref=e122]
+      - generic [ref=e125]
+      - generic [ref=e128]
+      - generic [ref=e131]
+  - generic [ref=e135]:
+    - generic [ref=e138]: AA
+    - generic [ref=e139]:
+      - text: About
+      - heading "Who I Am" [level=2] [ref=e140]
+      - generic [ref=e141]
+  - generic [ref=e186]:
+    - generic [ref=e187]: "[ 02 ] Capabilities"
+    - heading "What I Offer" [level=2] [ref=e188]
+    - paragraph [ref=e189]: Services I provide — from code to design to strategy.
+    - generic [ref=e190]:
+      - generic [ref=e191]
+      - generic [ref=e206]
+      - generic [ref=e221]
+      - generic [ref=e236]
+  - generic [ref=e251]:
+    - generic [ref=e252]:
+      - generic [ref=e253]
+      - generic [ref=e1422]
+    - generic [ref=e262]:
+      - generic [ref=e263]
+      - generic [ref=e287]
+      - generic [ref=e305]
+      - generic [ref=e326]
+  - generic [ref=e347]:
+    - generic:
+      - img
+    - generic [ref=e1599]:
+      - text: "[ 00 ] Process"
+      - heading "How I Work" [level=2] [ref=e1600]
+      - generic [ref=e1601]
+  - generic [ref=e348]:
+    - generic [ref=e349]: "[ 05 ] Projects"
+    - generic [ref=e352]:
+      - generic [ref=e358]
+      - generic [ref=e378]
+      - generic [ref=e398]
+      - generic [ref=e418]
+      - generic [ref=e438]
+      - generic [ref=e458]
+      - generic [ref=e478]
+      - generic [ref=e498]
+      - generic [ref=e518]
+      - generic [ref=e538]
+      - generic [ref=e558]
+      - generic [ref=e578]
+      - generic [ref=e598]
+  - generic [ref=e614]:
+    - generic [ref=e615]:
+      - generic [ref=e616]: "[ 07 ]"
+      - generic [ref=e617]: Testimonials
+    - generic [ref=e618]:
+      - generic
+      - generic [ref=e619]
+      - generic
+  - generic [ref=e649]:
+    - generic [ref=e650]: "[ 08 ] FAQ"
+    - heading "Frequently Asked Questions" [level=2] [ref=e651]
+    - paragraph [ref=e652]: Quick answers to common questions about working with me.
+    - generic [ref=e653]:
+      - button "01 What kind of projects do you take on?" [ref=e655]
+      - button "02 How long does a typical project take?" [ref=e663]
+      - button "03 What's your pricing model?" [ref=e671]
+      - button "04 Do you offer revisions?" [ref=e679]
+      - button "05 What do I need to provide to get started?" [ref=e687]
+      - button "06 Can you work with an existing site or brand?" [ref=e695]
+  - generic [ref=e708]:
+    - generic [ref=e709]:
+      - generic [ref=e710]
+      - heading "Transparent Pricing" [level=2] [ref=e713]
+      - paragraph [ref=e714]: No surprises. Every business deserves a great website at an accessible price.
+    - generic [ref=e715]:
+      - generic [ref=e718]
+      - generic [ref=e754]
+      - generic [ref=e800]
+    - link "Not sure which tier fits? Reach out — I'll help you figure it out." [ref=e840] [cursor=pointer]:
+      - /url: "#contact"
+      - img [ref=e841]
+      - text: Not sure which tier fits? Reach out — I'll help you figure it out.
+  - generic [ref=e1354]:
+    - generic [ref=e1355]: "[ 09 ] Contact"
+    - heading "Got a project?" [level=2] [ref=e1356]
+    - generic [ref=e1357]:
+      - img [ref=e1358]
+      - img [ref=e1359]
+      - img [ref=e1360]
+      - img [ref=e1361]
+      - generic [ref=e1363]
+      - generic [ref=e1393]
+  - generic [ref=e1404]:
+    - link "$300 Shop →" [ref=e1405] [cursor=pointer]:
+      - /url: /shop
+    - link "$120 Demo →" [ref=e1406] [cursor=pointer]:
+      - /url: /coffee
+  - button "Open Next.js Dev Tools" [ref=e1412] [cursor=pointer]:
+    - img [ref=e1413]
+  - alert [ref=e1590]

@@ -1,0 +1,583 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e7]:
+      - link "GitHub" [ref=e8] [cursor=pointer]:
+        - /url: https://github.com/djxdtho
+        - img [ref=e9]
+      - link "Instagram" [ref=e11] [cursor=pointer]:
+        - /url: https://instagram.com/AAelementsweb
+        - img [ref=e12]
+      - link "TikTok" [ref=e14] [cursor=pointer]:
+        - /url: https://tiktok.com/@aaelements
+        - img [ref=e15]
+      - link "Snapchat" [ref=e17] [cursor=pointer]:
+        - /url: https://snapchat.com/add/djxdtho
+        - img [ref=e18]
+      - link "Email" [ref=e20] [cursor=pointer]:
+        - /url: mailto:AAelementsweb@gmail.com
+        - img [ref=e21]
+    - generic:
+      - heading "AA Elements" [level=1]
+      - paragraph: Abdurrahman Ali
+      - paragraph:
+        - generic: 17 • Self-taught •|
+      - generic [ref=e24]:
+        - link "View Work" [ref=e25] [cursor=pointer]:
+          - /url: "#about"
+        - link "Let's Talk" [ref=e26] [cursor=pointer]:
+          - /url: "#about"
+  - generic [ref=e29]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]: •
+        - generic [ref=e33]:
+          - text: React
+          - generic: Component-based UI library
+      - generic [ref=e34]:
+        - generic [ref=e35]: •
+        - generic [ref=e36]:
+          - text: TypeScript
+          - generic: Typed JavaScript superset
+      - generic [ref=e37]:
+        - generic [ref=e38]: •
+        - generic [ref=e39]:
+          - text: UI/UX Design
+          - generic: Interface & experience design
+      - generic [ref=e40]:
+        - generic [ref=e41]: •
+        - generic [ref=e42]:
+          - text: WebGL
+          - generic: Browser 3D graphics API
+      - generic [ref=e43]:
+        - generic [ref=e44]: •
+        - generic [ref=e45]:
+          - text: Figma
+          - generic: Collaborative design tool
+      - generic [ref=e46]:
+        - generic [ref=e47]: •
+        - generic [ref=e48]:
+          - text: Tailwind CSS
+          - generic: Utility-first CSS framework
+      - generic [ref=e49]:
+        - generic [ref=e50]: •
+        - generic [ref=e51]:
+          - text: Three.js
+          - generic: 3D library for WebGL
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e54]: •
+        - generic [ref=e55]:
+          - text: React
+          - generic: Component-based UI library
+      - generic [ref=e56]:
+        - generic [ref=e57]: •
+        - generic [ref=e58]:
+          - text: TypeScript
+          - generic: Typed JavaScript superset
+      - generic [ref=e59]:
+        - generic [ref=e60]: •
+        - generic [ref=e61]:
+          - text: UI/UX Design
+          - generic: Interface & experience design
+      - generic [ref=e62]:
+        - generic [ref=e63]: •
+        - generic [ref=e64]:
+          - text: WebGL
+          - generic: Browser 3D graphics API
+      - generic [ref=e65]:
+        - generic [ref=e66]: •
+        - generic [ref=e67]:
+          - text: Figma
+          - generic: Collaborative design tool
+      - generic [ref=e68]:
+        - generic [ref=e69]: •
+        - generic [ref=e70]:
+          - text: Tailwind CSS
+          - generic: Utility-first CSS framework
+      - generic [ref=e71]:
+        - generic [ref=e72]: •
+        - generic [ref=e73]:
+          - text: Three.js
+          - generic: 3D library for WebGL
+  - generic [ref=e75]:
+    - generic [ref=e78]: AA
+    - generic [ref=e79]:
+      - text: About
+      - heading "Who I Am" [level=2] [ref=e80]
+      - generic [ref=e81]:
+        - paragraph [ref=e82]: "I'm Abdurrahman Ali — a 17-year-old self-taught web designer and developer from Nigeria. My journey started with pure curiosity: the desire to take something in my head and make it real on a screen."
+        - paragraph [ref=e83]: What began as tinkering with HTML and CSS in a text editor quickly became an obsession. I dove into JavaScript, then React, then the entire modern front-end ecosystem — not through courses or bootcamps, but through building things. Breaking them. Fixing them. Making them better.
+        - paragraph [ref=e84]:
+          - text: I specialize in modern, immersive digital experiences — blending clean design, smooth interactions, and thoughtful storytelling. Every project I ship has soul. I believe the best websites are the ones you
+          - emphasis [ref=e85]: feel
+          - text: ", not just see."
+        - blockquote [ref=e88]: “Small businesses deserve great websites too. I make that possible at accessible price points without ever compromising on quality. Every business — no matter how small — deserves a web presence that looks professional, loads fast, and converts visitors.”
+        - paragraph [ref=e89]: "My approach is simple: listen first, design second, build third. I don't just write code — I solve problems. Whether it's a landing page for a local business or a full-stack web app, I bring the same level of care, attention, and craftsmanship."
+        - paragraph [ref=e90]: Driven by a passion for UI/UX, interaction design, and front-end engineering, I push the boundaries of what the web can feel like. Not pages — experiences.
+        - generic [ref=e91]:
+          - generic [ref=e92]
+          - heading "My Journey" [level=3] [ref=e96]
+          - paragraph [ref=e97]: 2023 — 2026
+          - paragraph [ref=e98]: From first HTML tag to full-stack developer. Here's how it happened.
+        - generic [ref=e99]:
+          - generic [ref=e100]
+          - generic [ref=e103]
+          - generic [ref=e106]
+          - generic [ref=e109]
+        - generic [ref=e112]:
+          - generic [ref=e113]
+          - generic [ref=e116]
+          - generic [ref=e119]
+          - generic [ref=e122]
+  - generic [ref=e126]:
+    - generic [ref=e127]: "[ 02 ] Capabilities"
+    - heading "What I Offer" [level=2] [ref=e128]
+    - paragraph [ref=e129]: Services I provide — from code to design to strategy.
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]: "[01]"
+          - generic [ref=e134]: Develop
+          - generic [ref=e135]: "->"
+        - heading "Full-Stack Web Development" [level=3] [ref=e136]
+        - paragraph [ref=e137]: From concept to deployment
+        - generic [ref=e138]:
+          - generic [ref=e139]: React
+          - generic [ref=e140]: Next.js
+          - generic [ref=e141]: TypeScript
+          - generic [ref=e142]: Tailwind
+          - generic [ref=e143]: Node.js
+        - link "Start a project →" [ref=e144] [cursor=pointer]:
+          - /url: "#"
+          - text: Start a project
+          - generic [ref=e145]: →
+      - generic [ref=e146]:
+        - generic [ref=e147]:
+          - generic [ref=e148]: "[02]"
+          - generic [ref=e149]: Design
+          - generic [ref=e150]: "->"
+        - heading "UI/UX & Visual Design" [level=3] [ref=e151]
+        - paragraph [ref=e152]: Interfaces that feel right
+        - generic [ref=e153]:
+          - generic [ref=e154]: Figma
+          - generic [ref=e155]: Spline
+          - generic [ref=e156]: Prototyping
+          - generic [ref=e157]: Brand Identity
+          - generic [ref=e158]: Motion
+        - link "Discuss your vision →" [ref=e159] [cursor=pointer]:
+          - /url: "#"
+          - text: Discuss your vision
+          - generic [ref=e160]: →
+      - generic [ref=e161]:
+        - generic [ref=e162]:
+          - generic [ref=e163]: "[03]"
+          - generic [ref=e164]: Create
+          - generic [ref=e165]: "->"
+        - heading "Interactive Experiences" [level=3] [ref=e166]
+        - paragraph [ref=e167]: Web you can feel
+        - generic [ref=e168]:
+          - generic [ref=e169]: 3D Web
+          - generic [ref=e170]: WebGL
+          - generic [ref=e171]: Animation
+          - generic [ref=e172]: Creative Coding
+          - generic [ref=e173]: GSAP
+        - link "Build something cool →" [ref=e174] [cursor=pointer]:
+          - /url: "#"
+          - text: Build something cool
+          - generic [ref=e175]: →
+      - generic [ref=e176]:
+        - generic [ref=e177]:
+          - generic [ref=e178]: "[04]"
+          - generic [ref=e179]: Consult
+          - generic [ref=e180]: "->"
+        - heading "Technical Consultation" [level=3] [ref=e181]
+        - paragraph [ref=e182]: Strategy & architecture
+        - generic [ref=e183]:
+          - generic [ref=e184]: Code Review
+          - generic [ref=e185]: Architecture
+          - generic [ref=e186]: Performance
+          - generic [ref=e187]: Accessibility
+        - link "Let's talk shop →" [ref=e188] [cursor=pointer]:
+          - /url: "#"
+          - text: Let's talk shop
+          - generic [ref=e189]: →
+  - generic [ref=e191]:
+    - generic [ref=e193]:
+      - generic [ref=e194]:
+        - generic [ref=e196]: "[ 03 ]"
+        - generic [ref=e197]: Toolkit
+      - heading "My Toolkit" [level=2] [ref=e198]
+      - paragraph [ref=e199]: The technologies and tools I use to ship production-grade digital experiences.
+    - generic [ref=e200]:
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e203]: "[01]"
+          - generic [ref=e204]: Frontend
+        - heading "UI Engineering" [level=3] [ref=e205]
+        - generic [ref=e206]:
+          - link "React" [ref=e207] [cursor=pointer]:
+            - /url: https://react.dev
+          - link "Next.js" [ref=e210] [cursor=pointer]:
+            - /url: https://nextjs.org
+          - link "TypeScript" [ref=e213] [cursor=pointer]:
+            - /url: https://typescriptlang.org
+          - link "Tailwind CSS" [ref=e216] [cursor=pointer]:
+            - /url: https://tailwindcss.com
+          - link "Framer Motion" [ref=e219] [cursor=pointer]:
+            - /url: https://framer.com/motion
+          - link "Three.js" [ref=e222] [cursor=pointer]:
+            - /url: https://threejs.org
+      - generic [ref=e225]:
+        - generic [ref=e226]:
+          - generic [ref=e227]: "[02]"
+          - generic [ref=e228]: Design & Creative
+        - heading "Visual Craft" [level=3] [ref=e229]
+        - generic [ref=e230]:
+          - link "Figma" [ref=e231] [cursor=pointer]:
+            - /url: https://figma.com
+          - link "Spline" [ref=e234] [cursor=pointer]:
+            - /url: https://spline.design
+          - link "Blender" [ref=e237] [cursor=pointer]:
+            - /url: https://blender.org
+          - link "Photoshop" [ref=e240] [cursor=pointer]:
+            - /url: https://adobe.com/photoshop
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - generic [ref=e245]: "[03]"
+          - generic [ref=e246]: Languages
+        - heading "Core Languages" [level=3] [ref=e247]
+        - generic [ref=e248]:
+          - link "TypeScript" [ref=e249] [cursor=pointer]:
+            - /url: https://typescriptlang.org
+          - link "JavaScript" [ref=e252] [cursor=pointer]:
+            - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+          - link "Python" [ref=e255] [cursor=pointer]:
+            - /url: https://python.org
+          - link "HTML / CSS" [ref=e258] [cursor=pointer]:
+            - /url: https://developer.mozilla.org/en-US/docs/Web/HTML
+          - link "SQL" [ref=e261] [cursor=pointer]:
+            - /url: https://en.wikipedia.org/wiki/SQL
+      - generic [ref=e264]:
+        - generic [ref=e265]:
+          - generic [ref=e266]: "[04]"
+          - generic [ref=e267]: Tools & Infrastructure
+        - heading "The Stack" [level=3] [ref=e268]
+        - generic [ref=e269]:
+          - link "Git" [ref=e270] [cursor=pointer]:
+            - /url: https://git-scm.com
+          - link "VS Code" [ref=e273] [cursor=pointer]:
+            - /url: https://code.visualstudio.com
+          - link "Vercel" [ref=e276] [cursor=pointer]:
+            - /url: https://vercel.com
+          - link "Linux" [ref=e279] [cursor=pointer]:
+            - /url: https://linux.org
+          - link "Postman" [ref=e282] [cursor=pointer]:
+            - /url: https://postman.com
+  - generic [ref=e285]:
+    - generic:
+      - img
+    - generic [ref=e289]:
+      - text: "[ 00 ] Process"
+      - heading "How I Work" [level=2] [ref=e290]
+      - generic [ref=e291]:
+        - generic [ref=e292]:
+          - text: "01"
+          - heading "Analyze" [level=3] [ref=e293]
+          - paragraph [ref=e294]: Understand the problem, research the market, define requirements and user goals.
+        - generic [ref=e295]:
+          - text: "02"
+          - heading "Design" [level=3] [ref=e296]
+          - paragraph [ref=e297]: Architect the solution, craft wireframes, design systems, and high-fidelity mockups.
+        - generic [ref=e298]:
+          - text: "03"
+          - heading "Build" [level=3] [ref=e299]
+          - paragraph [ref=e300]: Develop with modern stacks, iterate fast, test thoroughly, ship with confidence.
+        - generic [ref=e301]:
+          - text: "04"
+          - heading "Deliver" [level=3] [ref=e302]
+          - paragraph [ref=e303]: Deploy, monitor, optimize — then support and evolve the product post-launch.
+  - generic [ref=e304]:
+    - generic [ref=e305]: "[ 05 ] Projects"
+    - generic [ref=e306]:
+      - generic [ref=e310]:
+        - generic [ref=e312]:
+          - generic [ref=e313]: "001"
+          - generic [ref=e314]
+        - generic [ref=e317]:
+          - img "FitTrack" [ref=e319]
+          - generic [ref=e320]
+      - generic [ref=e328]:
+        - generic [ref=e330]:
+          - generic [ref=e331]: "002"
+          - generic [ref=e332]
+        - generic [ref=e335]:
+          - img "Zari" [ref=e337]
+          - generic [ref=e338]
+      - generic [ref=e346]:
+        - generic [ref=e348]:
+          - generic [ref=e349]: "003"
+          - generic [ref=e350]
+        - generic [ref=e353]:
+          - img "Notes" [ref=e355]
+          - generic [ref=e356]
+      - generic [ref=e364]:
+        - generic [ref=e366]:
+          - generic [ref=e367]: "004"
+          - generic [ref=e368]
+        - generic [ref=e371]:
+          - img "Todo List" [ref=e373]
+          - generic [ref=e374]
+      - generic [ref=e382]:
+        - generic [ref=e384]:
+          - generic [ref=e385]: "005"
+          - generic [ref=e386]
+        - generic [ref=e389]:
+          - img "Digital Clock" [ref=e391]
+          - generic [ref=e392]
+      - generic [ref=e400]:
+        - generic [ref=e402]:
+          - generic [ref=e403]: "006"
+          - generic [ref=e404]
+        - generic [ref=e407]:
+          - img "PinVid" [ref=e409]
+          - generic [ref=e410]
+      - generic [ref=e418]:
+        - generic [ref=e420]:
+          - generic [ref=e421]: "007"
+          - generic [ref=e422]
+        - generic [ref=e425]:
+          - img "AA Elements" [ref=e427]
+          - generic [ref=e428]
+      - generic [ref=e436]:
+        - generic [ref=e438]:
+          - generic [ref=e439]: "008"
+          - generic [ref=e440]
+        - generic [ref=e443]:
+          - img "Millionaire" [ref=e445]
+          - generic [ref=e446]
+      - generic [ref=e454]:
+        - generic [ref=e456]:
+          - generic [ref=e457]: "009"
+          - generic [ref=e458]
+        - generic [ref=e461]:
+          - img "KAY-FITS" [ref=e463]
+          - generic [ref=e464]
+      - generic [ref=e472]:
+        - generic [ref=e474]:
+          - generic [ref=e475]: "010"
+          - generic [ref=e476]
+        - generic [ref=e479]:
+          - img "Birch & Bean — Starter" [ref=e481]
+          - generic [ref=e482]
+      - generic [ref=e490]:
+        - generic [ref=e492]:
+          - generic [ref=e493]: "011"
+          - generic [ref=e494]
+        - generic [ref=e497]:
+          - img "Birch & Bean — Professional" [ref=e499]
+          - generic [ref=e500]
+      - generic [ref=e508]:
+        - generic [ref=e510]:
+          - generic [ref=e511]: "012"
+          - generic [ref=e512]
+        - generic [ref=e515]:
+          - img "Birch & Bean — Premium" [ref=e517]
+          - generic [ref=e518]
+      - generic [ref=e526]:
+        - generic [ref=e528]:
+          - generic [ref=e529]: "013"
+          - generic [ref=e530]
+        - generic [ref=e533]:
+          - img "Ironclad Construction" [ref=e535]
+          - generic [ref=e536]
+  - generic [ref=e542]:
+    - generic [ref=e543]:
+      - generic [ref=e544]: "[ 07 ]"
+      - generic [ref=e545]: Testimonials
+    - generic [ref=e546]:
+      - generic:
+        - generic: "03"
+      - generic [ref=e551]:
+        - generic [ref=e1462]: Studio Noir
+        - blockquote [ref=e1464]:
+          - generic [ref=e1465]: Understood
+          - generic [ref=e1466]: our
+          - generic [ref=e1467]: vision
+          - generic [ref=e1468]: "on"
+          - generic [ref=e1469]: the
+          - generic [ref=e1470]: first
+          - generic [ref=e1471]: call
+          - generic [ref=e1472]: and
+          - generic [ref=e1473]: delivered
+          - generic [ref=e1474]: more
+          - generic [ref=e1475]: than
+          - generic [ref=e1476]: we
+          - generic [ref=e1477]: imagined.
+        - generic [ref=e570]:
+          - generic [ref=e1480]
+          - generic [ref=e576]
+      - generic:
+        - generic:
+          - generic: design • develop • deliver • repeat •
+          - generic: design • develop • deliver • repeat •
+          - generic: design • develop • deliver • repeat •
+          - generic: design • develop • deliver • repeat •
+  - generic [ref=e591]:
+    - generic [ref=e592]: "[ 08 ] FAQ"
+    - heading "Frequently Asked Questions" [level=2] [ref=e593]
+    - paragraph [ref=e594]: Quick answers to common questions about working with me.
+    - generic [ref=e595]:
+      - button "01 What kind of projects do you take on?" [ref=e597]:
+        - generic [ref=e598]:
+          - generic [ref=e599]: "01"
+          - heading "What kind of projects do you take on?" [level=3] [ref=e600]
+        - img [ref=e602]
+      - button "02 How long does a typical project take?" [ref=e605]:
+        - generic [ref=e606]:
+          - generic [ref=e607]: "02"
+          - heading "How long does a typical project take?" [level=3] [ref=e608]
+        - img [ref=e610]
+      - button "03 What's your pricing model?" [ref=e613]:
+        - generic [ref=e614]:
+          - generic [ref=e615]: "03"
+          - heading "What's your pricing model?" [level=3] [ref=e616]
+        - img [ref=e618]
+      - button "04 Do you offer revisions?" [ref=e621]:
+        - generic [ref=e622]:
+          - generic [ref=e623]: "04"
+          - heading "Do you offer revisions?" [level=3] [ref=e624]
+        - img [ref=e626]
+      - button "05 What do I need to provide to get started?" [ref=e629]:
+        - generic [ref=e630]:
+          - generic [ref=e631]: "05"
+          - heading "What do I need to provide to get started?" [level=3] [ref=e632]
+        - img [ref=e634]
+      - button "06 Can you work with an existing site or brand?" [ref=e637]:
+        - generic [ref=e638]:
+          - generic [ref=e639]: "06"
+          - heading "Can you work with an existing site or brand?" [level=3] [ref=e640]
+        - img [ref=e642]
+  - generic [ref=e645]:
+    - generic [ref=e646]:
+      - generic [ref=e647]:
+        - generic [ref=e648]: "[ 06 ]"
+        - generic [ref=e649]: Pricing
+      - heading "Transparent Pricing" [level=2] [ref=e650]
+      - paragraph [ref=e651]: No surprises. Every business deserves a great website at an accessible price.
+    - generic [ref=e652]:
+      - generic [ref=e655]:
+        - paragraph [ref=e656]: STARTER
+        - generic [ref=e658]:
+          - generic [ref=e659]: $120
+          - generic [ref=e660]: ₦180k
+        - paragraph [ref=e661]: one-time payment
+        - list [ref=e662]:
+          - listitem [ref=e663]
+          - listitem [ref=e667]
+          - listitem [ref=e671]
+          - listitem [ref=e675]
+          - listitem [ref=e679]
+          - listitem [ref=e683]
+        - generic [ref=e687]:
+          - link "Get Started" [ref=e688] [cursor=pointer]:
+            - /url: "#contact"
+          - paragraph [ref=e689]: Perfect for small businesses and personal sites
+      - generic [ref=e691]:
+        - generic [ref=e692]:
+          - img [ref=e693]
+          - generic [ref=e695]: Popular
+        - generic [ref=e696]:
+          - paragraph [ref=e697]: PROFESSIONAL
+          - generic [ref=e699]
+          - paragraph [ref=e702]: one-time payment
+          - list [ref=e703]
+          - generic [ref=e732]
+      - generic [ref=e737]:
+        - paragraph [ref=e738]: PREMIUM
+        - generic [ref=e740]:
+          - generic [ref=e741]: $900
+          - generic [ref=e742]: ₦1.35M
+        - paragraph [ref=e743]: one-time payment
+        - list [ref=e744]:
+          - listitem [ref=e745]
+          - listitem [ref=e749]
+          - listitem [ref=e753]
+          - listitem [ref=e757]
+          - listitem [ref=e761]
+          - listitem [ref=e765]
+          - listitem [ref=e769]
+        - generic [ref=e773]:
+          - link "Contact Sales" [ref=e774] [cursor=pointer]:
+            - /url: "#contact"
+          - paragraph [ref=e775]: For large-scale custom projects
+    - link "Not sure which tier fits? Reach out — I'll help you figure it out." [ref=e777] [cursor=pointer]:
+      - /url: "#contact"
+      - img [ref=e778]
+      - text: Not sure which tier fits? Reach out — I'll help you figure it out.
+  - generic [ref=e1343]:
+    - heading "Interactive Experience" [level=2] [ref=e1344]
+    - paragraph [ref=e1345]: Move your cursor or tap to explore the cube grid.
+  - generic [ref=e1347]:
+    - generic [ref=e1350]:
+      - generic [ref=e1356]: ➡➤⇛➤➤>⇛⇛>⇒>
+      - generic [ref=e1357]: "➤➡⇛⇒ >· : .: :>>:"
+      - generic [ref=e1358]: "➡➤⇒ : . .. ··:·"
+      - generic [ref=e1359]: "➡➡⇒: · ...·"
+      - generic [ref=e1360]: ➡➡ > >· ...
+      - generic [ref=e1361]: ➡➡⇛⇒· .
+      - generic [ref=e1362]: ➡⇛
+      - generic [ref=e1363]: "·⇒: ."
+      - generic [ref=e1364]: "➤⇒: ..·."
+      - generic [ref=e1365]: · ::·.
+      - generic [ref=e1366]: "➤⇒>· ➤➡➡➡⇛⇒: ⇒>>·."
+      - generic [ref=e1367]: ">· ⇛⇛⇛➡➡➡⇛>. ➤➤⇒:·."
+      - generic [ref=e1368]: "⇛⇒>: ⇛>·>➡➡➤⇛⇒· ➤ ➡➤>>·"
+      - generic [ref=e1369]: ⇛>. ⇛. ➤➡➤⇛⇛⇒· ➡ ➡➡⇛➤>··
+      - generic [ref=e1370]: "⇛⇒>: ⇒·➡➡➤ >·. ➡⇒➤⇒ :"
+      - generic [ref=e1371]: "⇛ ⇒⇒·⇛ ⇛⇛⇛➡➡ ⇛>: ⇒ >"
+      - generic [ref=e1372]: ⇛⇒>>⇛>:>:>:⇒· ⇒:· ⇛⇛➤➡➡⇛⇒>
+      - generic [ref=e1373]: ⇛⇒⇒>..· . . ⇒:. ⇛➤➡➤⇛ ·
+      - generic [ref=e1374]: "➡➤⇛>:. ➤:.➤➡➤ ➡➤ ⇒:"
+      - generic [ref=e1375]: ➡➡➤⇛>· ➤> ➤➤· ⇛> >
+      - generic [ref=e1376]: ➡➡➡➡➤➤⇛⇒⇛>➤⇛>➤⇛:➡⇛> ➡ ⇛ :·
+      - generic [ref=e1377]: ➤➡➡➡➡ ➡➡ ➡ ➡➡ ➡ ➤ ⇒>
+      - generic [ref=e1378]: ➤➡➡➡ ➡ ➡ ➡➡ ⇛ > ·
+      - generic [ref=e1379]: "⇛⇛ ➤ ➤➤ ⇛ ⇒ :"
+      - generic [ref=e1380]: ".>⇒> ⇒ ⇒ :"
+      - generic [ref=e1381]: ·. ·. ·
+    - generic [ref=e1391]: "[ 09 ] Contact"
+    - heading "Got a project?" [level=2] [ref=e1392]
+    - generic [ref=e1393]:
+      - img [ref=e1394]
+      - img [ref=e1395]
+      - img [ref=e1396]
+      - img [ref=e1397]
+      - generic [ref=e1399]:
+        - heading "Get in Touch" [level=2] [ref=e1400]
+        - paragraph [ref=e1401]: Have a project in mind or just want to say hi? Fill out the form and I'll get back to you within 24 hours.
+        - generic [ref=e1402]:
+          - generic [ref=e1403]
+          - generic [ref=e1411]
+          - generic [ref=e1418]
+      - generic [ref=e1427]:
+        - generic [ref=e1428]:
+          - generic [ref=e1429]: Name
+          - textbox "Your name" [ref=e1430]
+        - generic [ref=e1431]:
+          - generic [ref=e1432]: Email
+          - textbox "you@example.com" [ref=e1433]
+        - generic [ref=e1434]:
+          - generic [ref=e1435]: Message
+          - textbox "Tell me about your project..." [ref=e1436]
+        - button "Send Message" [ref=e1437]
+  - generic:
+    - img [ref=e1439]
+    - button [ref=e1442]
+  - generic [ref=e1448]:
+    - link "$300 Shop →" [ref=e1449] [cursor=pointer]:
+      - /url: /shop
+    - link "$120 Demo →" [ref=e1450] [cursor=pointer]:
+      - /url: /coffee
+  - button "Open Next.js Dev Tools" [ref=e1456] [cursor=pointer]:
+    - img [ref=e1457]
+  - alert [ref=e1460]

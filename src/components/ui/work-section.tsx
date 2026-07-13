@@ -194,6 +194,12 @@ export function WorkSection() {
     const row = rowRef.current
     if (!track || !row) return
 
+    let currentX = 0
+
+    function easeInOutCubic(t) {
+      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
+    }
+
     function tick() {
       rafId.current = 0
       const t = trackRef.current
@@ -203,10 +209,13 @@ export function WorkSection() {
       const vh = window.innerHeight
       const scrolled = vh - rect.top
       const raw = scrolled / rect.height
-      const deadZone = 0.1
-      const progress = Math.max(0, Math.min(1, (raw - deadZone) / (1 - deadZone)))
+      const eased = easeInOutCubic(Math.max(0, Math.min(1, raw)))
       const maxX = r.scrollWidth - window.innerWidth
-      r.style.transform = `translate3d(${-progress * maxX}px, 0, 0)`
+      const targetX = -eased * maxX
+      currentX += (targetX - currentX) * 0.12
+      if (Math.abs(currentX - targetX) > 0.01) {
+        r.style.transform = `translate3d(${currentX}px, 0, 0)`
+      }
     }
 
     function schedule() {
