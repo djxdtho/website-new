@@ -4,30 +4,22 @@ import type React from "react"
 
 import { useState, useEffect, useRef } from "react"
 import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from "framer-motion"
+import { useMediaQuery } from "@/hooks/use-media-query"
 
-const testimonials = [
-  {
-    quote: "He built something that actually feels alive. Our bounce rate dropped 40% the first week.",
-    author: "Tunde Bakare",
-    role: "Founder",
-    company: "Lagos Prints",
-  },
-  {
-    quote: "The most responsive, accessible site I've ever worked with. And he's 17. Unreal.",
-    author: "Aisha Mohammed",
-    role: "Product Manager",
-    company: "Pulse Africa",
-  },
-  {
-    quote: "Understood our vision on the first call and delivered more than we imagined.",
-    author: "David Okafor",
-    role: "Creative Director",
-    company: "Studio Noir",
-  },
+// Quote carousel. It holds the owner's own working principles, taken word for word from the About section.
+// These are not client testimonials, so the author is always the owner.
+const principles = [
+  { quote: "Listen first, design second, build third.", topic: "Approach" },
+  { quote: "Small businesses deserve great websites too.", topic: "Small business" },
+  { quote: "The best websites are the ones you feel, not just see.", topic: "Design" },
 ]
+
+const author = { name: "Abdurrahman Ali", role: "AA Elements" }
 
 export function Testimonial() {
   const [activeIndex, setActiveIndex] = useState(0)
+  const [paused, setPaused] = useState(false)
+  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)")
   const containerRef = useRef<HTMLDivElement>(null)
 
   const mouseX = useMotionValue(0)
@@ -50,25 +42,35 @@ export function Testimonial() {
     }
   }
 
-  const goNext = () => setActiveIndex((prev) => (prev + 1) % testimonials.length)
-  const goPrev = () => setActiveIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length)
+  const goNext = () => setActiveIndex((prev) => (prev + 1) % principles.length)
+  const goPrev = () => setActiveIndex((prev) => (prev - 1 + principles.length) % principles.length)
 
+  // Auto-advance, but stop while the visitor is hovering or has focus in here, and for reduced motion.
   useEffect(() => {
-    const timer = setInterval(goNext, 6000)
+    if (paused || reduceMotion) return
+    const timer = setInterval(() => setActiveIndex((prev) => (prev + 1) % principles.length), 6000)
     return () => clearInterval(timer)
-  }, [])
+  }, [paused, reduceMotion])
 
-  const current = testimonials[activeIndex]
+  const current = principles[activeIndex]
 
   return (
-    <section id="testimonials" className="relative z-10 py-24 md:py-32 px-6 overflow-hidden bg-background">
+    <section id="principles" className="relative z-10 py-24 md:py-32 px-6 overflow-hidden bg-background">
       <div className="max-w-6xl mx-auto">
         <div className="flex items-center gap-3 mb-12">
           <span className="font-mono text-[10px] text-white/30 tracking-[1px]">[ 07 ]</span>
-          <span className="font-mono text-[10px] text-white/40 tracking-[1px] uppercase">Testimonials</span>
+          <span className="font-mono text-[10px] text-white/40 tracking-[1px] uppercase">Principles</span>
         </div>
 
-        <div ref={containerRef} className="relative w-full" onMouseMove={handleMouseMove}>
+        <div
+          ref={containerRef}
+          className="relative w-full"
+          onMouseMove={handleMouseMove}
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
+          onFocus={() => setPaused(true)}
+          onBlur={() => setPaused(false)}
+        >
           <motion.div
             className="absolute -left-8 top-1/2 -translate-y-1/2 text-[12rem] md:text-[28rem] font-bold text-foreground/[0.03] select-none pointer-events-none leading-none tracking-tighter"
             style={{ x: numberX, y: numberY }}
@@ -96,14 +98,14 @@ export function Testimonial() {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3 }}
               >
-                Testimonials
+                Principles
               </motion.span>
 
               <div className="relative h-32 w-px bg-white/[0.06] mt-8">
                 <motion.div
                   className="absolute top-0 left-0 w-full bg-white origin-top"
                   animate={{
-                    height: `${((activeIndex + 1) / testimonials.length) * 100}%`,
+                    height: `${((activeIndex + 1) / principles.length) * 100}%`,
                   }}
                   transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                 />
@@ -122,7 +124,7 @@ export function Testimonial() {
                 >
                   <span className="inline-flex items-center gap-2 text-xs font-mono text-white/40 border border-white/[0.06] px-3 py-1">
                     <span className="w-1.5 h-1.5 bg-white/50" />
-                    {current.company}
+                    {current.topic}
                   </span>
                 </motion.div>
               </AnimatePresence>
@@ -184,8 +186,8 @@ export function Testimonial() {
                       style={{ originX: 0 }}
                     />
                     <div>
-                      <p className="text-base font-medium text-white">{current.author}</p>
-                      <p className="text-sm text-white/50">{current.role}</p>
+                      <p className="text-base font-medium text-white">{author.name}</p>
+                      <p className="text-sm text-white/50">{author.role}</p>
                     </div>
                   </motion.div>
                 </AnimatePresence>
@@ -193,7 +195,7 @@ export function Testimonial() {
                 <div className="flex items-center gap-4">
                   <motion.button
                     onClick={goPrev}
-                    aria-label="Previous testimonial"
+                    aria-label="Previous principle"
                     className="group relative w-12 h-12 border border-white/[0.12] flex items-center justify-center overflow-hidden hover:border-white/30 transition-colors"
                     whileTap={{ scale: 0.95 }}
                   >
@@ -222,7 +224,7 @@ export function Testimonial() {
 
                   <motion.button
                     onClick={goNext}
-                    aria-label="Next testimonial"
+                    aria-label="Next principle"
                     className="group relative w-12 h-12 border border-white/[0.12] flex items-center justify-center overflow-hidden hover:border-white/30 transition-colors"
                     whileTap={{ scale: 0.95 }}
                   >

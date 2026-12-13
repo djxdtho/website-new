@@ -7,6 +7,9 @@ import { CornerBrackets } from "@/components/ui/card"
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || ""
 
+// Scroll distance per project in the desktop horizontal track. It was 130vh each, which made the section about 17 screens tall.
+const SCROLL_PER_PROJECT_VH = 80
+
 const projects = [
   {
     id: "001",
@@ -196,7 +199,7 @@ export function WorkSection() {
 
     let currentX = 0
 
-    function easeInOutCubic(t) {
+    function easeInOutCubic(t: number) {
       return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
     }
 
@@ -241,8 +244,8 @@ export function WorkSection() {
         </span>
       </div>
 
-      {/* Desktop: horizontal scroll */}
-      <div ref={trackRef} className="relative hidden md:block" style={{ height: `${projects.length * 130}vh` }}>
+      {/* Desktop: horizontal scroll (skipped for visitors who ask for reduced motion) */}
+      <div ref={trackRef} className="relative hidden md:motion-safe:block" style={{ height: `${projects.length * SCROLL_PER_PROJECT_VH}vh` }}>
         <div className="sticky top-0 h-dvh overflow-hidden" style={{ willChange: "transform" }}>
           <div ref={rowRef} className="flex h-full" style={{ willChange: "transform" }}>
             {projects.map((project, i) => (
@@ -256,8 +259,8 @@ export function WorkSection() {
         </div>
       </div>
 
-      {/* Mobile: normal flow */}
-      <div className="md:hidden flex flex-col gap-6 px-6 pb-24">
+      {/* Mobile, and desktop with reduced motion: normal flow */}
+      <div className="md:motion-safe:hidden flex flex-col gap-6 px-6 pb-24 max-w-5xl mx-auto w-full">
         {projects.map((project, i) => (
           <ProjectCard key={project.id} project={project} idx={i} />
         ))}

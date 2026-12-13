@@ -8,7 +8,7 @@ const capabilities = [
     subtitle: "From concept to deployment",
     tags: ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"],
     cta: "Start a project",
-    href: "#",
+    href: "#contact",
   },
   {
     number: "02",
@@ -17,7 +17,7 @@ const capabilities = [
     subtitle: "Interfaces that feel right",
     tags: ["Figma", "Spline", "Prototyping", "Brand Identity", "Motion"],
     cta: "Discuss your vision",
-    href: "#",
+    href: "#contact",
   },
   {
     number: "03",
@@ -26,7 +26,7 @@ const capabilities = [
     subtitle: "Web you can feel",
     tags: ["3D Web", "WebGL", "Animation", "Creative Coding", "GSAP"],
     cta: "Build something cool",
-    href: "#",
+    href: "#contact",
   },
   {
     number: "04",
@@ -35,7 +35,7 @@ const capabilities = [
     subtitle: "Strategy & architecture",
     tags: ["Code Review", "Architecture", "Performance", "Accessibility"],
     cta: "Let's talk shop",
-    href: "#",
+    href: "#contact",
   },
 ]
 

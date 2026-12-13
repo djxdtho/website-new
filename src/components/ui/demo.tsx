@@ -10,7 +10,7 @@ import { ServicesSection } from "@/components/ui/services-section"
 import { MorphingSpinner } from "@/components/ui/morphing-spinner"
 import { motion, useScroll, useMotionValueEvent } from "framer-motion"
 import { ExpandableTabs } from "@/components/ui/expandable-tabs"
-import { User, Package, Wrench, Map, DollarSign, Briefcase, MessageSquare, HelpCircle, Phone } from "lucide-react"
+import { User, Package, Wrench, Map, DollarSign, Briefcase, Palette, FileText, MessageSquare, CircleHelp, Phone, type LucideIcon } from "lucide-react"
 import { ProcessTimeline } from "@/components/ui/process-timeline"
 import { CurvedMobileNav } from "@/components/ui/curved-mobile-nav"
 import { PricingSection } from "@/components/ui/pricing-section"
@@ -18,6 +18,9 @@ import { WorkSection } from "@/components/ui/work-section"
 import { Testimonial } from "@/components/ui/design-testimonial"
 import { FAQSection } from "@/components/ui/faq-section"
 import { ContactSection } from "@/components/ui/contact-section"
+import { DesignSection } from "@/components/ui/design-section"
+import { ResumeSection } from "@/components/ui/resume-section"
+import { useMediaQuery } from "@/hooks/use-media-query"
 import Cubes from "@/components/ui/Cubes"
 
 const phrases = [
@@ -33,20 +36,46 @@ const phrases = [
   "Let's create something memorable",
 ]
 
+type NavTab = { title: string; icon: LucideIcon; id: string } | { type: "separator" }
+
+// One list drives both the tab bar and the scroll-spy, so adding a section is a one-line change.
+const navTabs: NavTab[] = [
+  { title: "About", icon: User, id: "about" },
+  { title: "Services", icon: Package, id: "services" },
+  { type: "separator" },
+  { title: "Toolkit", icon: Wrench, id: "toolkit" },
+  { title: "Process", icon: Map, id: "process" },
+  { title: "Work", icon: Briefcase, id: "work" },
+  { title: "Design", icon: Palette, id: "design" },
+  { title: "CV", icon: FileText, id: "cv" },
+  { type: "separator" },
+  { title: "Principles", icon: MessageSquare, id: "principles" },
+  { type: "separator" },
+  { title: "FAQ", icon: CircleHelp, id: "faq" },
+  { title: "Pricing", icon: DollarSign, id: "pricing" },
+  { title: "Contact", icon: Phone, id: "contact" },
+]
+
+const sectionIds = navTabs.flatMap((tab) => ("id" in tab ? [tab.id] : []))
+
 function TypeWriter({ texts }: { texts: string[] }) {
+  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)")
   const [index, setIndex] = useState(0)
   const [display, setDisplay] = useState("")
   const [deleting, setDeleting] = useState(false)
 
   useEffect(() => {
+    if (reduceMotion) return
     const current = texts[index]
     let timer: ReturnType<typeof setTimeout>
 
     if (!deleting && display === current) {
       timer = setTimeout(() => setDeleting(true), 3000)
     } else if (deleting && display === "") {
-      setDeleting(false)
-      setIndex((i) => (i + 1) % texts.length)
+      timer = setTimeout(() => {
+        setDeleting(false)
+        setIndex((i) => (i + 1) % texts.length)
+      }, 250)
     } else {
       timer = setTimeout(
         () => {
@@ -61,7 +90,9 @@ function TypeWriter({ texts }: { texts: string[] }) {
     }
 
     return () => clearTimeout(timer)
-  }, [display, deleting, index, texts])
+  }, [display, deleting, index, texts, reduceMotion])
+
+  if (reduceMotion) return <span>{texts[0]}</span>
 
   return (
     <span>
@@ -162,6 +193,7 @@ export function SplineSceneBasic() {
   const [scrolled, setScrolled] = useState(false)
   const [activeSection, setActiveSection] = useState<string | null>(null)
   const overlayRef = useRef<HTMLDivElement>(null)
+  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)")
   const { scrollY } = useScroll()
 
   const scrollRaf = useRef(0)
@@ -174,15 +206,16 @@ export function SplineSceneBasic() {
   })
 
   useEffect(() => {
-    const t = setTimeout(() => setLoaded(true), 400)
+    if (reduceMotion) return
+    const t = setTimeout(() => setLoaded(true), 250)
     return () => clearTimeout(t)
-  }, [])
+  }, [reduceMotion])
 
   useEffect(() => {
     if (!loaded) return
     const el = overlayRef.current
     if (!el) return
-    const duration = 2000
+    const duration = 1200
     const phase1Split = 0.4
     let startTime: number | null = null
     let raf: number
@@ -220,8 +253,6 @@ export function SplineSceneBasic() {
     return () => cancelAnimationFrame(raf)
   }, [loaded])
 
-  const sectionIds = ["about", "services", "toolkit", "process", "work", "testimonials", "faq", "pricing", "contact"]
-
   useEffect(() => {
     let raf = 0
     const onScroll = () => {
@@ -253,19 +284,18 @@ export function SplineSceneBasic() {
     }
   }, [])
 
-  const sectionToTab: Record<string, number> = {
-    about: 0, services: 1, toolkit: 3, process: 4, work: 5, testimonials: 7, faq: 9, pricing: 10, contact: 11,
-  }
+  const activeTab = navTabs.findIndex((tab) => "id" in tab && tab.id === activeSection)
 
   const handleNav = (i: number | null) => {
     if (i === null) return
-    const id = sectionIds[i > 1 ? (i > 6 ? (i > 8 ? i - 3 : i - 2) : i - 1) : i]
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })
+    const tab = navTabs[i]
+    if (!tab || !("id" in tab)) return
+    document.getElementById(tab.id)?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" })
   }
 
   return (
     <>
-      {!revealed && (
+      {!revealed && !reduceMotion && (
         <div
           ref={overlayRef}
           className="fixed inset-0 z-50 flex flex-col items-center justify-center overflow-hidden bg-black"
@@ -298,22 +328,9 @@ export function SplineSceneBasic() {
           AA
         </span>
         <ExpandableTabs
-          tabs={[
-            { title: "About", icon: User },
-            { title: "Services", icon: Package },
-            { type: "separator" },
-            { title: "Toolkit", icon: Wrench },
-            { title: "Process", icon: Map },
-            { title: "Work", icon: Briefcase },
-            { type: "separator" },
-            { title: "Testimonials", icon: MessageSquare },
-            { type: "separator" },
-            { title: "FAQ", icon: HelpCircle },
-            { title: "Pricing", icon: DollarSign },
-            { title: "Contact", icon: Phone },
-          ]}
+          tabs={navTabs}
           size="lg"
-          selected={activeSection ? sectionToTab[activeSection] ?? null : null}
+          selected={activeTab >= 0 ? activeTab : null}
           onChange={handleNav}
         />
         <div className="w-10" />
@@ -358,10 +375,10 @@ export function SplineSceneBasic() {
             <TypeWriter texts={phrases} />
           </p>
           <div className="mt-10 flex gap-4 pointer-events-auto">
-            <a href="#about" className="px-6 py-3 text-sm font-semibold text-primary-foreground bg-foreground hover:bg-foreground/80 transition-colors duration-200">
+            <a href="#work" className="px-6 py-3 text-sm font-semibold text-primary-foreground bg-foreground hover:bg-foreground/80 transition-colors duration-200">
               View Work
             </a>
-            <a href="#about" className="px-6 py-3 text-sm font-semibold text-foreground border border-white/20 hover:bg-white hover:text-black transition-colors duration-200">
+            <a href="#contact" className="px-6 py-3 text-sm font-semibold text-foreground border border-white/20 hover:bg-white hover:text-black transition-colors duration-200">
               Let&apos;s Talk
             </a>
           </div>
@@ -497,7 +514,8 @@ export function SplineSceneBasic() {
                 <div className="flex gap-8 mt-8 flex-wrap">
                   <Stat num={2} label="Years Coding" />
                   <Stat num={15} label="Projects Built" />
-                  <Stat num={8} label="Happy Clients" />
+                  {/* 9 = the pieces shown in the Design section */}
+                  <Stat num={9} label="Designs Made" />
                   <div className="text-center min-w-[80px]">
                     <div className="text-3xl md:text-4xl font-bold text-foreground">100%</div>
                     <div className="text-xs text-white/55 mt-1 font-mono tracking-wider uppercase">Self-taught</div>
@@ -517,7 +535,13 @@ export function SplineSceneBasic() {
       {/* ─── WORK ─── */}
       <WorkSection />
 
-      {/* ─── TESTIMONIALS ─── */}
+      {/* ─── DESIGN ─── */}
+      <DesignSection />
+
+      {/* ─── CV & CREATIVE PORTFOLIO ─── */}
+      <ResumeSection />
+
+      {/* ─── PRINCIPLES (quote carousel) ─── */}
       <Testimonial />
 
       {/* ─── FAQ ─── */}
