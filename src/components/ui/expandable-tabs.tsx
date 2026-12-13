@@ -109,6 +109,9 @@ export function ExpandableTabs({
         return (
           <motion.button
             key={tab.title}
+            type="button"
+            aria-label={tab.title}
+            aria-current={selected === index ? "true" : undefined}
             variants={buttonVariants}
             initial={false}
             animate="animate"

@@ -2,7 +2,8 @@
 
 import { useState, useEffect, useRef } from "react"
 import { motion, AnimatePresence } from "framer-motion"
-import { User, Package, Briefcase, DollarSign, X, HelpCircle, Phone } from "lucide-react"
+import { User, Package, Briefcase, Palette, FileText, DollarSign, X, CircleHelp, Phone } from "lucide-react"
+import { useMediaQuery } from "@/hooks/use-media-query"
 
 const socials = [
   { label: "GitHub", href: "https://github.com/djxdtho",
@@ -48,21 +49,26 @@ const items = [
   { label: "About", icon: User, id: "about" },
   { label: "Services", icon: Package, id: "services" },
   { label: "Work", icon: Briefcase, id: "work" },
-  { label: "FAQ", icon: HelpCircle, id: "faq" },
+  { label: "Design", icon: Palette, id: "design" },
+  { label: "CV", icon: FileText, id: "cv" },
+  { label: "FAQ", icon: CircleHelp, id: "faq" },
   { label: "Pricing", icon: DollarSign, id: "pricing" },
   { label: "Contact", icon: Phone, id: "contact" },
 ]
 
 const OPEN_HEIGHT = 290
 const CLOSED_HEIGHT = 100
+// Eight items need a wider arc than six did, or neighbouring labels collide.
+const ARC_RADIUS = 150
 
 export function CurvedMobileNav() {
   const [open, setOpen] = useState(false)
   const navRef = useRef<HTMLDivElement>(null)
+  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)")
 
   const scrollTo = (id: string) => {
     setOpen(false)
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })
+    document.getElementById(id)?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" })
   }
 
   useEffect(() => {
@@ -119,6 +125,9 @@ export function CurvedMobileNav() {
         className="absolute bottom-[52px] z-10 w-14 h-14 flex items-center justify-center border border-white/20 bg-black text-white"
         whileTap={{ scale: 0.9 }}
         onClick={() => setOpen(!open)}
+        type="button"
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
       >
         <AnimatePresence mode="wait">
           {open ? (
@@ -156,7 +165,7 @@ export function CurvedMobileNav() {
             {items.map((item, i) => {
               const angle = -75 + (i / (items.length - 1)) * 150
               const rad = (angle * Math.PI) / 180
-              const r = 120
+              const r = ARC_RADIUS
               const x = Math.sin(rad) * r
               const y = -Math.cos(rad) * r - 5 + (i === 0 || i === items.length - 1 ? 10 : 0)
 

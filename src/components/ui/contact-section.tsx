@@ -1,7 +1,7 @@
 "use client"
 
 import { useRef, useState } from "react"
-import { Mail, Phone, MapPin, CheckCircle, XCircle } from "lucide-react"
+import { Mail, Phone, MapPin, CircleCheckBig, CircleX } from "lucide-react"
 import emailjs from "@emailjs/browser"
 import { ContactCard } from "@/components/ui/contact-card"
 import { Input } from "@/components/ui/input"
@@ -53,9 +53,9 @@ function ContactForm() {
         disabled={status === "sending"}
       >
         {status === "sending" ? "Sending..." : status === "sent" ? (
-          <span className="inline-flex items-center gap-2"><CheckCircle className="w-4 h-4" /> Sent!</span>
+          <span className="inline-flex items-center gap-2"><CircleCheckBig className="w-4 h-4" /> Sent!</span>
         ) : status === "error" ? (
-          <span className="inline-flex items-center gap-2"><XCircle className="w-4 h-4" /> Failed. Try again.</span>
+          <span className="inline-flex items-center gap-2"><CircleX className="w-4 h-4" /> Failed. Try again.</span>
         ) : "Send Message"}
       </Button>
     </form>

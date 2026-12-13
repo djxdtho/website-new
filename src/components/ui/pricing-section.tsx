@@ -5,7 +5,7 @@ import { buttonVariants } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { cn } from "@/lib/utils"
 import { motion, useScroll, useTransform } from "framer-motion"
-import { Check, Star, HelpCircle } from "lucide-react"
+import { Check, Star, CircleHelp } from "lucide-react"
 import { FallingPattern } from "@/components/ui/falling-pattern"
 
 
@@ -41,7 +41,7 @@ const plans = [
       "1-2 week delivery",
       "Priority support",
     ],
-    description: "Ideal for growing businesses \u2014 Most Popular",
+    description: "Ideal for growing businesses",
     buttonText: "Get Started",
     href: "#contact",
     isPopular: true,
@@ -144,7 +144,7 @@ export function PricingSection() {
                     <div className="absolute top-0 right-0 bg-white py-1 px-3 flex items-center gap-1.5">
                       <Star className="text-black h-3.5 w-3.5 fill-black" />
                       <span className="text-black text-[10px] font-semibold font-mono tracking-wider uppercase">
-                        Popular
+                        Recommended
                       </span>
                     </div>
                   )}
@@ -212,7 +212,7 @@ export function PricingSection() {
             href="#contact"
             className="inline-flex items-center gap-2 text-sm font-mono text-white/50 hover:text-white transition-colors duration-200"
           >
-            <HelpCircle className="h-4 w-4" />
+            <CircleHelp className="h-4 w-4" />
             Not sure which tier fits? Reach out &mdash; I&apos;ll help you figure it out.
           </a>
         </motion.div>

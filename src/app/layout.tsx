@@ -5,6 +5,7 @@ import "./globals.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: "#000000",
 };
 
 const hanken = Hanken_Grotesk({
@@ -25,9 +26,14 @@ const spaceMono = Space_Mono({
   weight: ["400", "700"],
 });
 
+const title = "Abdurrahman Ali | AA Elements";
+const description =
+  "Graphic designer, web designer and digital content creator based in Abuja, Nigeria. Posters, websites and short videos.";
+
 export const metadata: Metadata = {
-  title: "Portfolio | Interactive 3D",
-  description: "A modern portfolio with interactive 3D scenes built with Spline and Next.js",
+  title,
+  description,
+  openGraph: { title, description, type: "website" },
 };
 
 export default function RootLayout({
